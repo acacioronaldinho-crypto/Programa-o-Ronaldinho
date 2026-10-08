@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acesso Administrativo | SOMOSCONTA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/admin.js"></script>
+</head>
+<body>
+  <header data-site-header></header>
+
+  <main>
+    <section class="section container">
+      <div class="form-card admin-login">
+        <span class="eyebrow">Área reservada</span>
+        <h1>Administração</h1>
+        <p>Entre com a conta autorizada para gerir os pedidos de inscrição.</p>
+
+        <form id="adminLoginForm">
+          <label for="adminEmail">E-mail administrativo</label>
+          <input id="adminEmail" type="email" autocomplete="username" required>
+
+          <label for="adminPassword">Palavra-passe</label>
+          <input id="adminPassword" type="password" autocomplete="current-password" required>
+
+          <button class="btn btn-primary" type="submit">Entrar</button>
+          <p id="adminLoginStatus" class="form-status" aria-live="polite"></p>
+        </form>
+
+        <p><a href="index.html">← Voltar à página inicial</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+</body>
+</html>

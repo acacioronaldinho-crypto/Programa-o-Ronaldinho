@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel Administrativo | SOMOSCONTA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/admin.js"></script>
+</head>
+<body>
+  <header data-site-header></header>
+
+  <main class="section container">
+    <div class="admin-heading">
+      <div>
+        <span class="eyebrow">Área restrita</span>
+        <h1>Painel de <em>administração</em></h1>
+        <p>Gestão dos pedidos de inscrição.</p>
+      </div>
+      <button class="btn btn-outline" id="adminLogout" type="button">Terminar sessão</button>
+    </div>
+
+    <div class="admin-stats">
+      <article class="stat-card">
+        <span>Total de pedidos</span>
+        <strong id="totalRequests">—</strong>
+      </article>
+      <article class="stat-card">
+        <span>Pendentes</span>
+        <strong id="pendingRequests">—</strong>
+      </article>
+      <article class="stat-card">
+        <span>Confirmados</span>
+        <strong id="confirmedRequests">—</strong>
+      </article>
+    </div>
+
+    <section class="admin-panel">
+      <div class="admin-panel-heading">
+        <div>
+          <h2>Pedidos de inscrição</h2>
+          <p>Os dados pessoais devem ser tratados apenas por pessoas autorizadas.</p>
+        </div>
+        <button class="btn btn-primary" id="refreshRequests" type="button">Actualizar</button>
+      </div>
+
+      <p id="adminStatus" class="form-status" aria-live="polite">
+        A verificar autenticação e ligação à base de dados…
+      </p>
+
+      <div class="table-responsive">
+        <table class="price-table">
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Candidato</th>
+              <th>Contacto</th>
+              <th>Curso</th>
+              <th>Estado</th>
+              <th>Acção</th>
+            </tr>
+          </thead>
+          <tbody id="requestsTable">
+            <tr>
+              <td colspan="6">Os pedidos aparecerão aqui depois de configurar o Firebase.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+</body>
+</html>

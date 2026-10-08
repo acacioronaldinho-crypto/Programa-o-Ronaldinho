@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inscrições | SOMOSCONTA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header data-site-header></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow light">Dê o primeiro passo</span>
+        <h1>Formulário de <em>inscrição.</em></h1>
+        <p>Preencha os seus dados para manifestar interesse numa formação.</p>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="form-layout">
+        <div>
+          <span class="eyebrow">Antes de começar</span>
+          <h2>Invista nas suas <em>competências.</em></h2>
+          <p>Depois de enviar o pedido, a equipa deverá confirmar a disponibilidade do curso, o calendário, a duração e as condições de pagamento.</p>
+          <div class="notice">
+            O preenchimento deste formulário não garante uma vaga nem representa confirmação de pagamento.
+          </div>
+        </div>
+
+        <form class="form-card" id="registrationForm">
+          <h2>Os seus dados</h2>
+
+          <label for="fullName">Nome completo</label>
+          <input id="fullName" name="nome" autocomplete="name" required>
+
+          <label for="regEmail">E-mail</label>
+          <input id="regEmail" name="email" type="email" autocomplete="email" required>
+
+          <label for="phone">Telefone</label>
+          <input id="phone" name="telefone" type="tel" autocomplete="tel" placeholder="+244 ..." required>
+
+          <label for="province">Província</label>
+          <select id="province" name="provincia" required>
+            <option value="">Seleccione a província</option>
+            <option>Bengo</option><option>Benguela</option><option>Bié</option>
+            <option>Cabinda</option><option>Cuanza Norte</option><option>Cuanza Sul</option>
+            <option>Cunene</option><option>Huambo</option><option>Huíla</option>
+            <option>Luanda</option><option>Lunda Norte</option><option>Lunda Sul</option>
+            <option>Malanje</option><option>Moxico</option><option>Namibe</option>
+            <option>Uíge</option><option>Zaire</option><option>Cuando</option>
+            <option>Cubango</option><option>Icolo e Bengo</option><option>Moxico Leste</option>
+            <option>Alto Zambeze</option><option>Outras localidades</option>
+          </select>
+
+          <label for="course">Curso pretendido</label>
+          <select id="course" name="curso" required>
+            <option value="">Seleccione um curso</option>
+            <option value="Informática">Informática</option>
+            <option value="Excel Avançado">Excel Avançado</option>
+            <option value="Programação Web">Programação Web</option>
+            <option value="Cabeamento Estruturado">Cabeamento Estruturado</option>
+            <option value="Design Gráfico">Design Gráfico</option>
+            <option value="Fotografia e Edição">Fotografia e Edição</option>
+            <option value="Contabilidade Geral">Contabilidade Geral</option>
+            <option value="Gestão de Recursos Humanos">Gestão de Recursos Humanos</option>
+            <option value="Empreendedorismo">Empreendedorismo</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Comunicação e Oratória">Comunicação e Oratória</option>
+            <option value="Secretariado Executivo e Atendimento ao Público">Secretariado Executivo e Atendimento ao Público</option>
+            <option value="Higiene e Segurança no Trabalho">Higiene e Segurança no Trabalho</option>
+          </select>
+
+          <div class="selected-course-price">
+            Preço indicativo: <strong id="coursePrice">Seleccione um curso</strong>
+          </div>
+
+          <label for="schedule">Modalidade preferida</label>
+          <select id="schedule" name="modalidade" required>
+            <option value="">Seleccione uma modalidade</option>
+            <option>Presencial</option>
+            <option>Online</option>
+            <option>Por confirmar</option>
+          </select>
+
+          <label for="observations">Observações (opcional)</label>
+          <textarea id="observations" name="observacoes" rows="4" placeholder="Indique dúvidas ou necessidades relevantes."></textarea>
+
+          <label class="consent-row">
+            <input type="checkbox" id="consent" required>
+            <span>Autorizo o contacto para tratar deste pedido de inscrição e compreendo que o envio não confirma uma vaga.</span>
+          </label>
+
+          <button class="btn btn-primary" type="submit">Validar pedido</button>
+          <p id="registrationStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+
+ 
+<script type="module" src="js/inscricoes.js"></script>
+
+</body>
+</html>

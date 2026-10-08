@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Preços dos Cursos | SOMOSCONTA</title>
+  <meta name="description" content="Consulte os preços dos cursos de informática, tecnologia, gestão e desenvolvimento profissional da SOMOSCONTA.">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+
+  <style>
+    .pricing-intro {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .pricing-tools {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin: 0 0 30px;
+      flex-wrap: wrap;
+    }
+
+    .pricing-search {
+      flex: 1;
+      min-width: 220px;
+      max-width: 420px;
+      padding: 13px 16px;
+      border: 1px solid #e2e8ef;
+      border-radius: 8px;
+      background: #fff;
+      font-size: 0.95rem;
+    }
+
+    .pricing-group {
+      margin-top: 45px;
+    }
+
+    .pricing-group h2 {
+      margin-bottom: 22px;
+      font-size: 1.7rem;
+    }
+
+    .pricing-table-wrap {
+      overflow-x: auto;
+      border: 1px solid #e2e8ef;
+      border-radius: 14px;
+      background: #fff;
+      box-shadow: 0 8px 25px rgba(16, 36, 58, 0.05);
+    }
+
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    .pricing-table th,
+    .pricing-table td {
+      padding: 18px;
+      border-bottom: 1px solid #e2e8ef;
+    }
+
+    .pricing-table th {
+      color: #fff;
+      background: #10243a;
+      font-size: 0.85rem;
+    }
+
+    .pricing-table td {
+      color: #243449;
+    }
+
+    .pricing-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .pricing-table tbody tr:hover {
+      background: #fffaf0;
+    }
+
+    .pricing-amount {
+      color: #10243a;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .pricing-enrol {
+      display: inline-block;
+      padding: 9px 14px;
+      color: #fff;
+      background: #10243a;
+      border-radius: 7px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .pricing-enrol:hover {
+      color: #091726;
+      background: #d9ad55;
+    }
+
+    .pricing-note {
+      margin-top: 28px;
+      padding: 22px;
+      background: #fff8e9;
+      border-left: 4px solid #d9ad55;
+      border-radius: 8px;
+    }
+
+    .pricing-note p:last-child {
+      margin-bottom: 0;
+    }
+
+    .pricing-empty {
+      display: none;
+      padding: 25px;
+      text-align: center;
+      color: #6c7a8b;
+    }
+
+    @media (max-width: 600px) {
+      .pricing-table th,
+      .pricing-table td {
+        padding: 12px;
+        font-size: 0.82rem;
+      }
+
+      .pricing-group h2 {
+        font-size: 1.4rem;
+      }
+
+      .pricing-tools {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .pricing-search {
+        max-width: none;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header data-site-header></header>
+
+  <main>
+    <!-- Cabeçalho -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow light">Investimento na sua formação</span>
+
+        <h1>Preços dos <em>cursos.</em></h1>
+
+        <p>
+          Conheça os valores indicativos das nossas formações em tecnologia,
+          gestão e desenvolvimento profissional. Escolha o curso que melhor
+          corresponde aos seus objectivos.
+        </p>
+
+        <a href="#lista-precos" class="btn btn-gold">
+          Consultar preços
+        </a>
+      </div>
+    </section>
+
+    <!-- Introdução -->
+    <section class="section container" id="lista-precos">
+      <div class="pricing-intro">
+        <span class="eyebrow">Tabela de preços</span>
+        <h2>Escolha o seu próximo <em>passo.</em></h2>
+
+        <p>
+          Os valores abaixo são propostas de preços em kwanzas.
+          Confirme com a SOMOSCONTA os valores oficiais, a duração,
+          o calendário e as condições de pagamento antes de se inscrever.
+        </p>
+      </div>
+
+      <!-- Pesquisa -->
+      <div class="pricing-tools">
+        <input
+          class="pricing-search"
+          type="search"
+          id="courseSearch"
+          placeholder="Pesquisar um curso..."
+          aria-label="Pesquisar curso por nome"
+        >
+
+        <span id="courseCount" aria-live="polite">
+          13 cursos disponíveis
+        </span>
+      </div>
+
+      <!-- Tecnologia -->
+      <section class="pricing-group">
+        <h2>01. Tecnologia e Informática</h2>
+
+        <div class="pricing-table-wrap">
+          <table class="pricing-table">
+            <thead>
+              <tr>
+                <th>Curso</th>
+                <th>Preço indicativo</th>
+                <th>Inscrição</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr data-course="Informática">
+                <td>Informática</td>
+                <td class="pricing-amount">25.000 Kz</td>
+                <td><a class="pricing-enrol" href="inscricoes.html?curso=Inform%C3%A1tica">Inscrever-me</a></td>
+              </tr>
+
+              <tr data-course="Excel Avançado">
+                <td>Excel Avançado</td>
+                <td class="pricing-amount">30.000 Kz</td>
+                <td><a class="pricing-enrol" href="inscricoes.html?curso=Excel%20Avan%C3%A7ado">Inscrever-me</a></td>
+              </tr>
+
+              <tr data-course="Programação Web">
+                <td>Programação Web</td>
+                <td class="pricing-amount">45.000 Kz</td>
+                <td><a class="pricing-enrol" href="inscricoes.html?curso=Programa%C3%A7%C3%A3o%20Web">Inscrever-me</a></td>
+              </tr>
+
+              <tr data-course="Cabeamento Estruturado">
+                <td>Cabeamento Estruturado</td>
+                <td class="pricing-amount">40.000 Kz</td>
+                <td><a class="pricing-enrol" href="inscricoes.html?curso=Cabeamento%20Estruturado">Inscrever-me</a></td>
+              </tr>
+
+              <tr data-course="Design Gráfico">
+                <td>Design Gráfico</td>
+                <td class="pricing-amount">35.000 Kz</td>
+                <td><a class="pricing-enrol" href="inscricoes.html?curso=Design%20Gr%C3%A1fico">Inscrever-me</a></td>
+              </tr>
+
+              <tr data-course="Fotografia e Edição">
+                <td>Fotografia e Edição</td>
+                <td class="pricing-amount">35.000 Kz</td>
+                <td><a class="pricing-enrol" href="inscricoes.html?curso=Fotografia%20e%20Edi%C3%A7%C3%A3o">Inscrever-me</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Gestão -->
+      <section class="pricing-group">
+        <h2>02. Gestão e Negócio</h2>
+
+        <div class="pricing-table-wrap">
+          <table class="pricing-table">
+            <thead>
+              <tr>
+                <th>Curso</th>
+                <th>Preço indicativo</th>
+                <th>Inscrição</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr data-course="Contabilidade Geral">
+                <td>Contabilidade Geral</td>
+                <td class="pricing-amount">35.000 Kz</td>
+                <td><a class="pricing-enrol" href="inscricoes.html?curso=Contabilidade%20Geral">Inscrever-me</a></td>
+              </tr>
+
+              <tr data-course="Gestão de Recursos Humanos">
+                <td>Gestão de Recursos Humanos</td>
+                <td class="pricing-amount">35.000 Kz</td>
+                <td><a class="pricing-enrol" href="inscricoes.html?curso=Gest%C3%A3o%20de%20Recursos%20Humanos">Inscrever-me</a></td>
+              </tr>
+
+              <tr data-course="Empreendedorismo">
+                <td>Empreendedorismo</td>
+                <td class="pricing-amount">25.000 Kz</td>
+                <td><a class="pricing-enrol" href="inscricoes.html?curso=Empreendedorismo">Inscrever-me</a></td>
+              </tr>
+
+              <tr data-course="Marketing">
+                <td>Marketing</td>
+                <td class="pricing-amount">30.000 Kz</td>
+                <td><a class="pricing-enrol" href="inscricoes.html?curso=Marketing">Inscrever-me</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Desenvolvimento -->
+      <section class="pricing-group">
+        <h2>03. Desenvolvimento Profissional</h2>
+
+        <div class="pricing-table-wrap">
+          <table class="pricing-table">
+            <thead>
+              <tr>
+                <th>Curso</th>
+                <th>Preço indicativo</th>
+                <th>Inscrição</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr data-course="Comunicação e Oratória">
+                <td>Comunicação e Oratória</td>
+                <td class="pricing-amount">25.000 Kz</td>
+                <td><a class="pricing-enrol" href="inscricoes.html?curso=Comunica%C3%A7%C3%A3o%20e%20Orat%C3%B3ria">Inscrever-me</a></td>
+              </tr>
+
+              <tr data-course="Secretariado Executivo e Atendimento ao Público">
+                <td>Secretariado Executivo e Atendimento ao Público</td>
+                <td class="pricing-amount">30.000 Kz</td>
+                <td><a class="pricing-enrol" href="inscricoes.html?curso=Secretariado%20Executivo%20e%20Atendimento%20ao%20P%C3%BAblico">Inscrever-me</a></td>
+              </tr>
+
+              <tr data-course="Higiene e Segurança no Trabalho">
+                <td>Higiene e Segurança no Trabalho</td>
+                <td class="pricing-amount">30.000 Kz</td>
+                <td><a class="pricing-enrol" href="inscricoes.html?curso=Higiene%20e%20Seguran%C3%A7a%20no%20Trabalho">Inscrever-me</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <p class="pricing-empty" id="noResults">
+        Não foram encontrados cursos com esse nome.
+      </p>
+
+      <!-- Condições -->
+      <div class="pricing-note">
+        <h3>Informações importantes</h3>
+
+        <p>
+          Os preços são indicativos e ainda devem ser confirmados pela
+          administração da SOMOSCONTA.
+        </p>
+
+        <p>
+          Antes de efectuar qualquer pagamento, confirme a duração do curso,
+          a modalidade, o calendário, os materiais incluídos e a existência
+          de eventuais taxas adicionais.
+        </p>
+
+        <a href="contactos.html" class="text-link">
+          Solicitar mais informações →
+        </a>
+      </div>
+
+      <div class="center-action">
+        <a href="inscricoes.html" class="btn btn-primary">
+          Inscrever-me num curso
+        </a>
+
+        <a href="index.html" class="btn btn-outline">
+          Voltar à página inicial
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+
+  <!-- Pesquisa funcional -->
+  <script>
+    const searchInput = document.getElementById("courseSearch");
+    const courseRows = [
+      ...document.querySelectorAll(".pricing-table tbody tr[data-course]")
+    ];
+
+    const countLabel = document.getElementById("courseCount");
+    const noResults = document.getElementById("noResults");
+    const groups = document.querySelectorAll(".pricing-group");
+
+    function searchCourses() {
+      const term = searchInput.value
+        .trim()
+        .toLocaleLowerCase("pt-PT");
+
+      let visibleCount = 0;
+
+      courseRows.forEach(row => {
+        const courseName = row.dataset.course.toLocaleLowerCase("pt-PT");
+        const matches = courseName.includes(term);
+
+        row.hidden = !matches;
+
+        if (matches) visibleCount++;
+      });
+
+      groups.forEach(group => {
+        const visibleRows = group.querySelectorAll(
+          'tbody tr[data-course]:not([hidden])'
+        );
+
+        group.hidden = visibleRows.length === 0;
+      });
+
+      countLabel.textContent =
+        `${visibleCount} ${visibleCount === 1 ? "curso encontrado" : "cursos encontrados"}`;
+
+      noResults.style.display = visibleCount === 0 ? "block" : "none";
+    }
+
+    searchInput.addEventListener("input", searchCourses);
+  </script>
+</body>
+</html>

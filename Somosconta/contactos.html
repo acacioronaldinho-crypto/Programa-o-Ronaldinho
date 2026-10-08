@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contactos | SOMOSCONTA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header data-site-header></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow light">Estamos disponíveis para ajudar</span>
+        <h1>Entre em <em>contacto.</em></h1>
+        <p>Envie as suas dúvidas sobre cursos, inscrições, preços e horários.</p>
+      </div>
+    </section>
+
+    <section class="section container contact-layout">
+      <div>
+        <span class="eyebrow">Fale connosco</span>
+        <h2>Como podemos <em>ajudar?</em></h2>
+        <p>Preencha o formulário. Para receber a mensagem, será necessário configurar um serviço de envio ou ligar o formulário ao Firebase.</p>
+
+        <div class="contact-info">
+          <h3>Informações</h3>
+          <p><strong>Localização:</strong> Angola</p>
+          <p><strong>E-mail:</strong> substitua pelo endereço oficial da SOMOSCONTA.</p>
+          <p><strong>Telefone:</strong> adicione o número oficial de atendimento.</p>
+          <p><strong>Horário:</strong> indique os horários reais de atendimento.</p>
+        </div>
+      </div>
+
+      <form class="form-card" id="contactForm">
+        <h2>Enviar mensagem</h2>
+
+        <label for="contactName">Nome completo</label>
+        <input id="contactName" name="nome" type="text" autocomplete="name" required>
+
+        <label for="contactEmail">E-mail</label>
+        <input id="contactEmail" name="email" type="email" autocomplete="email" required>
+
+        <label for="contactSubject">Assunto</label>
+        <select id="contactSubject" name="assunto" required>
+          <option value="">Seleccione um assunto</option>
+          <option>Informações sobre cursos</option>
+          <option>Preços e pagamentos</option>
+          <option>Inscrição</option>
+          <option>Parcerias</option>
+          <option>Outro assunto</option>
+        </select>
+
+        <label for="contactMessage">Mensagem</label>
+        <textarea id="contactMessage" name="mensagem" rows="5" required></textarea>
+
+        <button class="btn btn-primary" type="submit">Preparar mensagem</button>
+        <p id="contactStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const nome = document.getElementById("contactName").value.trim();
+      const email = document.getElementById("contactEmail").value.trim();
+      const assunto = document.getElementById("contactSubject").value;
+      const mensagem = document.getElementById("contactMessage").value.trim();
+      const status = document.getElementById("contactStatus");
+
+      if (!nome || !email || !assunto || !mensagem) {
+        status.textContent = "Preencha todos os campos.";
+        return;
+      }
+
+      const corpo = `Nome: ${nome}\nE-mail: ${email}\n\n${mensagem}`;
+      const mailto = `mailto:COLOQUE_O_EMAIL_OFICIAL_AQUI?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(corpo)}`;
+
+      status.textContent = "Será aberta a aplicação de e-mail do seu dispositivo. A mensagem ainda terá de ser enviada por si.";
+      window.location.href = mailto;
+    });
+  </script>
+</body>
+</html>
